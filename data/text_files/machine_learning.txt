@@ -1,0 +1,21 @@
+Machine Learning Basics
+
+    Machine Learning (ML) is a branch of Artificial Intelligence that focuses on building systems that can learn from data and improve their performance without being explicitly programmed. Instead of following fixed instructions, ML models identify patterns and make decisions based on past experiences.
+
+At its core, machine learning involves feeding large amounts of data into algorithms, allowing them to recognize relationships and generate predictions. For example, an ML model can be trained to detect spam emails, recommend movies, or predict stock prices.
+
+There are three main types of machine learning:
+
+Supervised Learning – The model is trained on labeled data (e.g., predicting house prices).
+Unsupervised Learning – The model finds patterns in unlabeled data (e.g., customer segmentation).
+Reinforcement Learning – The model learns by interacting with an environment and receiving rewards or penalties.
+
+Machine learning relies heavily on concepts like data preprocessing, feature extraction, model training, and evaluation. Popular algorithms include decision trees, support vector machines, and neural networks.
+
+With the growth of data and computational power, ML has become essential in many real-world applications such as healthcare, finance, autonomous vehicles, and recommendation systems.
+
+🎯 In short:
+
+Machine Learning enables computers to learn from data and make intelligent decisions, powering many modern technologies we use today.
+
+    

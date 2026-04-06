@@ -1,0 +1,7 @@
+Python Progtramming Introduction
+
+    Python is a high-level, interpreted programming language known for its simplicity and readability. It was created by Guido van Rossum and first released in 1991. Python is widely used across various domains such as web development, data science, artificial intelligence, automation, and more.
+
+One of Python’s biggest strengths is its easy-to-understand syntax, which makes it an excellent choice for beginners. Unlike many other programming languages, Python uses simple English-like commands, allowing developers to focus more on problem-solving rather than complex syntax rules.
+
+Python supports multiple programming paradigms, including procedural, object-oriented, and functional programming. This flexibility allows developers to write efficient and scalable code for different types of applications.
